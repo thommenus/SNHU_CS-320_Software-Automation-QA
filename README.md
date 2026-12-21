@@ -1,2 +1,7 @@
-# CS-320_Software-Automation-QA
-A Java program utilized to practice JUnit testing
+# SNHU_CS-320_Software-Automation-QA
+A Java program utilized to practice JUnit 5 testing
+
+I can ensure my code, program, and software is function and secure with careful consideration for readable and concise code. In the development of this contact service I wrote tests which ensured valid and expected inputs were accepted while invalid and unexpected were denied. The easier I could reference and understand code I had written the easier it was to efficiently write thorough tests.
+Incorporating user needs into the program is a matter first of understanding those needs, and then implementing both the acceptance and rejection standards. Rejection in particular must measure and deny the inverse of everything that is not accepted, which may be difficult to predict ahead of time. But by developing tests alongside the code by the requirements of the software I can asses whether the code behaves as requested and intended rather than simply executing without error.
+The manner I approach designing software is first to understand the requirements. What is the end, the method, and the scope? I then determine the best order of classes, methods, etc. that are suited to satisfying those requirements.
+Through this course I have come to better appreciate designing software with consideration for later testing and maintenance. It needs not only to satisfy immediate requirements expediently but be sufficiently ordered such that it future use and modification does not introduce unnecessary defects.
